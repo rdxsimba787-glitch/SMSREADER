@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SMS READER • com.ishan.sms • © Ishan -->
+<resources>
+    <style name="Theme.RHSmsReader" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#007AFF</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#E5F0FF</item>
+        <item name="colorOnSecondaryContainer">#007AFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">#000000</item>
+        <item name="materialAlertDialogTheme">@style/IosAlertDialog</item>
+    </style>
+
+    <style name="IosAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/IosDialogShape</item>
+        <item name="android:backgroundDimAmount">0.25</item>
+        <item name="colorSurface">#F2FFFFFF</item>
+    </style>
+    <style name="IosDialogShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="IosCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">#FFFFFF</item>
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="IosChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/ios_chip_bg</item>
+        <item name="android:textColor">@color/ios_chip_text</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipCornerRadius">16dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipIconVisible">false</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="IosTabIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+
+    <style name="IosLargeTitle">
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+    <style name="IosSectionHeader">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#8E8E93</item>
+        <item name="android:layout_marginStart">32dp</item>
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:layout_marginBottom">6dp</item>
+    </style>
+    <style name="IosRowTitle">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+    <style name="IosRowSub">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#8E8E93</item>
+    </style>
+</resources>

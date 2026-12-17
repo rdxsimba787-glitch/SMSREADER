@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SMS READER • com.ishan.sms • © Ishan -->
+<resources>
+    <color name="bg">#F2F2F7</color>
+    <color name="ink">#000000</color>
+    <color name="muted">#8E8E93</color>
+    <color name="purple">#007AFF</color>
+    <color name="ios_blue">#007AFF</color>
+    <color name="ios_green">#34C759</color>
+    <color name="ios_red">#FF3B30</color>
+    <color name="ios_orange">#FF9500</color>
+    <color name="ios_fill">#E5E5EA</color>
+    <color name="ios_sep">#C6C6C8</color>
+    <color name="bar_glass">#D9F9F9F9</color>
+    <color name="purple_card">#E5F0FF</color>
+    <color name="pink_card">#FFE5E3</color>
+    <color name="green_card">#DFF7E6</color>
+    <color name="dark_card">#1C1C1E</color>
+    <color name="ic_launcher_background">#007AFF</color>
+</resources>
